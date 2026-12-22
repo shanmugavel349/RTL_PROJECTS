@@ -1,0 +1,114 @@
+$date
+	Fri Jul 24 01:47:19 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module tb_top $end
+$var wire 4 ! y [3:0] $end
+$var reg 1 " din $end
+$var reg 2 # s [1:0] $end
+$scope module dut $end
+$var wire 1 " din $end
+$var wire 2 $ s [1:0] $end
+$var wire 4 % y [3:0] $end
+$var wire 1 & w1 $end
+$var wire 1 ' w0 $end
+$scope module dut1 $end
+$var wire 1 " din $end
+$var wire 1 ( s $end
+$var reg 2 ) y [1:0] $end
+$upscope $end
+$scope module dut2 $end
+$var wire 1 ' din $end
+$var wire 1 * s $end
+$var reg 2 + y [1:0] $end
+$upscope $end
+$scope module dut3 $end
+$var wire 1 & din $end
+$var wire 1 , s $end
+$var reg 2 - y [1:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b0 -
+0,
+b1 +
+0*
+b1 )
+0(
+1'
+0&
+b1 %
+b0 $
+b0 #
+1"
+b1 !
+$end
+#10
+b10 !
+b10 %
+b10 +
+1*
+1,
+b1 #
+b1 $
+#20
+b1 -
+0'
+1&
+b100 !
+b100 %
+b10 )
+b0 +
+1(
+0*
+0,
+b10 #
+b10 $
+#30
+b1000 !
+b1000 %
+b10 -
+1*
+1,
+b11 #
+b11 $
+#40
+b0 !
+b0 %
+b0 -
+0&
+0(
+0*
+0,
+b0 )
+b0 #
+b0 $
+0"
+#50
+1*
+1,
+b1 #
+b1 $
+#60
+1(
+0*
+0,
+b10 #
+b10 $
+#70
+1*
+1,
+b11 #
+b11 $
+#80

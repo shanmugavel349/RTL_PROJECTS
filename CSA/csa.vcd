@@ -1,0 +1,368 @@
+$date
+	Fri Jul 31 17:27:33 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module tb_csa $end
+$var wire 4 ! sum [3:0] $end
+$var wire 1 " cout $end
+$var reg 4 # ain [3:0] $end
+$var reg 4 $ bin [3:0] $end
+$var reg 1 % cin $end
+$scope module dut $end
+$var wire 4 & ain [3:0] $end
+$var wire 4 ' bin [3:0] $end
+$var wire 1 % cin $end
+$var wire 4 ( sum1 [3:0] $end
+$var wire 4 ) sum0 [3:0] $end
+$var wire 4 * sum [3:0] $end
+$var wire 1 + cout1 $end
+$var wire 1 , cout0 $end
+$var wire 1 " cout $end
+$scope module dut1 $end
+$var wire 4 - ain [3:0] $end
+$var wire 4 . bin [3:0] $end
+$var wire 1 / cin $end
+$var wire 4 0 sum [3:0] $end
+$var wire 1 , cout $end
+$var wire 1 1 c3 $end
+$var wire 1 2 c2 $end
+$var wire 1 3 c1 $end
+$scope module dut1 $end
+$var wire 1 4 ain $end
+$var wire 1 5 bin $end
+$var wire 1 / cin $end
+$var wire 1 3 cout $end
+$var wire 1 6 sum $end
+$upscope $end
+$scope module dut2 $end
+$var wire 1 7 ain $end
+$var wire 1 8 bin $end
+$var wire 1 3 cin $end
+$var wire 1 2 cout $end
+$var wire 1 9 sum $end
+$upscope $end
+$scope module dut3 $end
+$var wire 1 : ain $end
+$var wire 1 ; bin $end
+$var wire 1 2 cin $end
+$var wire 1 1 cout $end
+$var wire 1 < sum $end
+$upscope $end
+$scope module dut4 $end
+$var wire 1 = ain $end
+$var wire 1 > bin $end
+$var wire 1 1 cin $end
+$var wire 1 , cout $end
+$var wire 1 ? sum $end
+$upscope $end
+$upscope $end
+$scope module dut2 $end
+$var wire 4 @ ain [3:0] $end
+$var wire 4 A bin [3:0] $end
+$var wire 1 B cin $end
+$var wire 4 C sum [3:0] $end
+$var wire 1 + cout $end
+$var wire 1 D c3 $end
+$var wire 1 E c2 $end
+$var wire 1 F c1 $end
+$scope module dut1 $end
+$var wire 1 G ain $end
+$var wire 1 H bin $end
+$var wire 1 B cin $end
+$var wire 1 F cout $end
+$var wire 1 I sum $end
+$upscope $end
+$scope module dut2 $end
+$var wire 1 J ain $end
+$var wire 1 K bin $end
+$var wire 1 F cin $end
+$var wire 1 E cout $end
+$var wire 1 L sum $end
+$upscope $end
+$scope module dut3 $end
+$var wire 1 M ain $end
+$var wire 1 N bin $end
+$var wire 1 E cin $end
+$var wire 1 D cout $end
+$var wire 1 O sum $end
+$upscope $end
+$scope module dut4 $end
+$var wire 1 P ain $end
+$var wire 1 Q bin $end
+$var wire 1 D cin $end
+$var wire 1 + cout $end
+$var wire 1 R sum $end
+$upscope $end
+$upscope $end
+$scope module dut3 $end
+$var wire 1 S in1 $end
+$var wire 1 T in2 $end
+$var wire 1 % sel $end
+$var reg 1 U out $end
+$upscope $end
+$scope module dut4 $end
+$var wire 1 V in1 $end
+$var wire 1 W in2 $end
+$var wire 1 % sel $end
+$var reg 1 X out $end
+$upscope $end
+$scope module dut5 $end
+$var wire 1 Y in1 $end
+$var wire 1 Z in2 $end
+$var wire 1 % sel $end
+$var reg 1 [ out $end
+$upscope $end
+$scope module dut6 $end
+$var wire 1 \ in1 $end
+$var wire 1 ] in2 $end
+$var wire 1 % sel $end
+$var reg 1 ^ out $end
+$upscope $end
+$scope module dut7 $end
+$var wire 1 , in1 $end
+$var wire 1 + in2 $end
+$var wire 1 % sel $end
+$var reg 1 " out $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+0^
+0]
+0\
+0[
+0Z
+0Y
+0X
+0W
+0V
+0U
+1T
+0S
+0R
+0Q
+0P
+0O
+0N
+0M
+0L
+0K
+0J
+1I
+0H
+0G
+0F
+0E
+0D
+b1 C
+1B
+b0 A
+b0 @
+0?
+0>
+0=
+0<
+0;
+0:
+09
+08
+07
+06
+05
+04
+03
+02
+01
+b0 0
+0/
+b0 .
+b0 -
+0,
+0+
+b0 *
+b0 )
+b1 (
+b0 '
+b0 &
+0%
+b0 $
+b0 #
+0"
+b0 !
+$end
+#10
+b1 !
+b1 *
+1U
+1%
+#20
+1^
+1\
+1]
+1?
+1R
+11
+1D
+0[
+12
+1E
+0X
+0Y
+0Z
+0V
+0W
+0<
+0O
+13
+b1000 )
+b1000 0
+09
+1F
+b1001 (
+b1001 C
+0L
+b1000 !
+b1000 *
+0U
+15
+1;
+1H
+1N
+14
+17
+1G
+1J
+0%
+b101 $
+b101 '
+b101 .
+b101 A
+b11 #
+b11 &
+b11 -
+b11 @
+#30
+b1001 !
+b1001 *
+1U
+1%
+#40
+1[
+1Y
+01
+1X
+1<
+1V
+02
+1^
+0"
+1S
+19
+1\
+0,
+0T
+0]
+1+
+16
+03
+b1111 )
+b1111 0
+1?
+0I
+b0 (
+b0 C
+0R
+b1111 !
+b1111 *
+1U
+05
+0;
+1>
+0H
+0N
+1Q
+1:
+1M
+0%
+b1000 $
+b1000 '
+b1000 .
+b1000 A
+b111 #
+b111 &
+b111 -
+b111 @
+#50
+0U
+0X
+0[
+b0 !
+b0 *
+0^
+1"
+1%
+#60
+0S
+1V
+1Y
+1T
+1W
+1Z
+1\
+1]
+06
+13
+19
+12
+1<
+11
+1I
+1L
+1O
+b1110 )
+b1110 0
+1?
+1,
+b1111 (
+b1111 C
+1R
+0U
+1X
+1[
+b1110 !
+b1110 *
+1^
+1"
+15
+18
+1;
+1H
+1K
+1N
+1=
+1P
+0%
+b1111 $
+b1111 '
+b1111 .
+b1111 A
+b1111 #
+b1111 &
+b1111 -
+b1111 @
+#70
+b1111 !
+b1111 *
+1U
+1%
+#80

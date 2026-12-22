@@ -1,0 +1,64 @@
+$date
+	Tue Aug 11 17:26:09 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module tb_dflipflop $end
+$var wire 1 ! q_bar $end
+$var wire 1 " q $end
+$var reg 1 # clk $end
+$var reg 1 $ d_in $end
+$scope module dut $end
+$var wire 1 # clk $end
+$var wire 1 $ d_in $end
+$var reg 1 " q $end
+$var reg 1 ! q_bar $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+0$
+0#
+x"
+x!
+$end
+#5
+0"
+1!
+1#
+#10
+0#
+#12
+1$
+#15
+1"
+0!
+1#
+#20
+0#
+#25
+1#
+#28
+0$
+#30
+0#
+#35
+0"
+1!
+1#
+#40
+0#
+#45
+1#
+#50
+0#
+#51
+1$

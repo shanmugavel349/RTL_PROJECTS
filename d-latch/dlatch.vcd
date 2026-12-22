@@ -1,0 +1,40 @@
+$date
+	Sat Aug  8 15:15:42 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module tb_dlatch $end
+$var wire 1 ! q_bar $end
+$var wire 1 " q $end
+$var reg 1 # d $end
+$var reg 1 $ en $end
+$scope module dut1 $end
+$var wire 1 # d $end
+$var wire 1 $ en $end
+$var reg 1 " q $end
+$var reg 1 ! q_bar $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+1$
+0#
+0"
+1!
+$end
+#10
+1#
+0$
+#20
+0#
+1$
+#30
+0$

@@ -1,0 +1,62 @@
+#! /usr/bin/vvp
+:ivl_version "12.0 (stable)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision + 0;
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/system.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/vhdl_sys.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/vhdl_textio.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/v2005_math.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/va_math.vpi";
+S_0x599a38316b80 .scope module, "tb_halfadder" "tb_halfadder" 2 1;
+ .timescale 0 0;
+v0x599a38329c70_0 .net "carry", 0 0, L_0x599a3832a130;  1 drivers
+v0x599a38329d30_0 .var "input_1", 0 0;
+v0x599a38329e00_0 .var "input_2", 0 0;
+v0x599a38329f00_0 .net "sum", 0 0, L_0x599a38329fd0;  1 drivers
+S_0x599a38316d10 .scope module, "dut" "half_adder" 2 5, 3 1 0, S_0x599a38316b80;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "input_1";
+    .port_info 1 /INPUT 1 "input_2";
+    .port_info 2 /OUTPUT 1 "sum";
+    .port_info 3 /OUTPUT 1 "carry";
+L_0x599a38329fd0 .functor XOR 1, v0x599a38329d30_0, v0x599a38329e00_0, C4<0>, C4<0>;
+L_0x599a3832a130 .functor AND 1, v0x599a38329d30_0, v0x599a38329e00_0, C4<1>, C4<1>;
+v0x599a38305ad0_0 .net "carry", 0 0, L_0x599a3832a130;  alias, 1 drivers
+v0x599a38329970_0 .net "input_1", 0 0, v0x599a38329d30_0;  1 drivers
+v0x599a38329a30_0 .net "input_2", 0 0, v0x599a38329e00_0;  1 drivers
+v0x599a38329b00_0 .net "sum", 0 0, L_0x599a38329fd0;  alias, 1 drivers
+    .scope S_0x599a38316b80;
+T_0 ;
+    %vpi_call 2 14 "$dumpfile", "half.vcd" {0 0 0};
+    %vpi_call 2 15 "$dumpvars", 32'sb00000000000000000000000000000000, S_0x599a38316b80 {0 0 0};
+    %vpi_call 2 17 "$display", "Time\011A\011B\011SUM\011CARRY" {0 0 0};
+    %vpi_call 2 18 "$monitor", "%0t\011%b\011%b\011%b\011%b", $time, v0x599a38329d30_0, v0x599a38329e00_0, v0x599a38329f00_0, v0x599a38329c70_0 {0 0 0};
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x599a38329d30_0, 0, 1;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x599a38329e00_0, 0, 1;
+    %delay 10, 0;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x599a38329d30_0, 0, 1;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v0x599a38329e00_0, 0, 1;
+    %delay 10, 0;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v0x599a38329d30_0, 0, 1;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x599a38329e00_0, 0, 1;
+    %delay 10, 0;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v0x599a38329d30_0, 0, 1;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v0x599a38329e00_0, 0, 1;
+    %delay 10, 0;
+    %vpi_call 2 26 "$finish" {0 0 0};
+    %end;
+    .thread T_0;
+# The file index is used to find the file name in the following table.
+:file_names 4;
+    "N/A";
+    "<interactive>";
+    "tb_halfadder.v";
+    "half_adder.v";
